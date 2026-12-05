@@ -52,7 +52,7 @@ tauri-plugin-updater = "2"
 # Lists the fonts installed on the machine, for the font settings. WKWebView cannot do it.
 fontdb = "0.24"
 # Writes the Excel (.xlsx) files of an export.
-rust_xlsxwriter = "0.102"
+rust_xlsxwriter = "0.105"
 # Reads the showplan XML of SQL Server for the query plan tree.
 roxmltree = "0.20"
 
